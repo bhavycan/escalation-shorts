@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael", "speed": 1.15,
+ "highlight": ["plank","cracker","snaps","soup","beams","pier","truck","sags","towers","cables","suspension","goose","toll","dollars"],
+ "lines": [
+  {"id":"hook",  "mood":"sneaky", "text":"You lay one plank across a river, and Milo strolls onto it."},
+  {"id":"brag",  "mood":"sneaky", "text":"Congratulations, you've built a bridge with the confidence of a soggy cracker."},
+  {"id":"snap",  "mood":"fail", "text":"The plank snaps. Milo is now soup.", "pause":0.2},
+  {"id":"beams", "mood":"build", "text":"So you add two thick beams, and a stone pier in the middle."},
+  {"id":"truck", "mood":"tension", "text":"Then a truck shows up, and the deck sags like wet bread."},
+  {"id":"cables","mood":"build", "text":"So you raise tall towers and hang the deck from steel cables."},
+  {"id":"done",  "mood":"triumph", "text":"Congratulations, you've built a suspension bridge."},
+  {"id":"goose", "mood":"twist", "text":"Then a goose sets up a toll booth."},
+  {"id":"pay",   "mood":"twist", "text":"Milo now pays five dollars to cross his own bridge.", "pause":0.3}
+ ]
+}

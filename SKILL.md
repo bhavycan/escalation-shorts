@@ -23,7 +23,8 @@ Read `references/format.md` (measured pacing and beat sheet) before writing the 
    use, their creations are not.
 4. **Write `script.json`** (see `assets/example/`), giving lines a `mood` so the score follows the story
    (`references/music.md`). Then `python3 scripts/tts.py PROJECT`; it prints length and
-   words per second. Fix the script now, because every shot time hangs off it.
+   words per second. Two voices: Kokoro (default, fast) or the more expressive Chatterbox (`"engine":"chatterbox"`), see
+   `references/voice.md`. Fix the script now, because every shot time hangs off it.
 5. **Write `story.js`:** one shot per caption beat, cued to spoken words (`'snap:snaps'`). Build the sets as
    functions with options, so the same place can appear intact, broken and upgraded. Give every colour a surface
    (`surfaces({...})`) before anything else, and plan where water, a polished floor or light beams can shine: flat plastic colour is the first thing viewers complain about.
@@ -48,5 +49,5 @@ renderer (not yet tested). Blender's own engines were measured at 12-14 s a fram
 ## Limits
 
 The look is close to a simple Blender render but without bounced light between coloured surfaces, and characters are jointed toys, not
-rigged skins. The voice is a local Kokoro voice, and word times are estimated from phoneme lengths, so a caption can be off by about a
-tenth of a second. You cannot hear the result: measure it, and say so.
+rigged skins. With the Kokoro voice, word times are estimated from phoneme lengths, so a caption can be off by about a
+tenth of a second; Chatterbox word times are measured. You cannot hear the result: measure it, and say so.

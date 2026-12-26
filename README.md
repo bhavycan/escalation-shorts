@@ -8,7 +8,7 @@ teaches one real engineering idea, and it grows until it is absurd. It writes th
 ## What it does
 - **3D scenes** in three.js with procedural textures, normal maps, soft shadows, subsurface scattering, reflections, caustics, volumetric fog and motion blur. No GPU needed.
 - **Music** composed to the story and played with recorded orchestra samples.
-- **Narration** with an offline voice (Kokoro), one-word captions, callouts and sound effects.
+- **Narration** with a choice of two open-source voices: Kokoro (fast) or Chatterbox (more expressive, or your own voice from a sample). One-word captions, callouts and sound effects.
 
 ![The same shots before and after the lighting effects](docs/effects.jpg)
 
@@ -21,6 +21,7 @@ Needs Python 3, Node/npm and ffmpeg.
 ```bash
 export ESC_HOME=~/.cache/escalation-shorts
 bash scripts/setup.sh                       # once; downloads a ~120 MB voice model
+bash scripts/setup.sh chatterbox            # optional; the expressive voice, about 10 GB
 cp -r assets/example my-video
 python3 scripts/tts.py my-video             # voice
 python3 scripts/render.py my-video --sheet  # one preview frame per shot
@@ -30,8 +31,8 @@ python3 scripts/mix.py my-video             # music + effects -> my-video/build/
 On 2 CPU cores a 30-second film takes about 25-30 minutes and a 2-minute film about 90-120.
 
 ## Guides
-[Story format](references/format.md) · [Writing scenes](references/engine.md) · [Music](references/music.md)
+[Story format](references/format.md) · [Writing scenes](references/engine.md) · [Music](references/music.md) · [Voices](references/voice.md)
 
 ## Credits
 Instrument samples: [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) (CC0). Rendering: [three.js](https://threejs.org).
-Voice: [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx). Fonts: Fredoka and Archivo Black.
+Voices: [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx), [Chatterbox](https://github.com/resemble-ai/chatterbox) (MIT; its audio carries an inaudible AI watermark). Fonts: Fredoka and Archivo Black.
